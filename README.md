@@ -1,11 +1,11 @@
 # Sound-alike drug stress test for ElevenLabs Scribe
 
-Word error rate treats every mistake the same. A pharmacy doesn't.
+Word error rate treats every mistake the same but a pharmacy doesn't.
 *"Refill my prednisolone"* heard as *"prednisone"* is one wrong word in nine
 (WER 0.11) and a medication error.
 
 This repo measures how often speech-to-text turns a drug into a different drug
-under phone-call conditions, using **look-alike/sound-alike (LASA)** pairs from
+under phone call conditions, using **look-alike/sound-alike (LASA)** pairs from
 ISMP's List of Confused Drug Names.
 
 **Write-up: [WRITEUP.md](WRITEUP.md)** · Results: [results/report.md](results/report.md)
@@ -18,8 +18,8 @@ ISMP's List of Confused Drug Names.
 | `scribe_v3` + formulary `keyterms` | **0 (0.0%)** | 0.3% | 99.7% |
 | `scribe_v2_medical` | 3 (0.5%) | 5.1% | 94.4% |
 
-Synthetic voices are a stand-in for real patients: read the limits in the
-write-up before quoting these numbers. (`medical_plus_vocab` in the report has
+Synthetic voices are a stand in for real patients: read the limits in the
+write up before quoting these numbers. (`medical_plus_vocab` in the report has
 only 6 smoke-test rows and should not be read.)
 
 ## Pipeline
@@ -39,7 +39,7 @@ calling the API. `pytest -q` runs 20 offline tests (no API key needed).
 ## Scoring
 
 Each transcript is mapped to a drug: RapidFuzz match on the pair, a
-brand↔generic table ([data/synonyms.csv](data/synonyms.csv)), and a 23,696-name
+brand↔generic table ([data/synonyms.csv](data/synonyms.csv)), and a 23,696 name
 lexicon built from the FDA NDC directory ([src/build_lexicon.py](src/build_lexicon.py)).
 Outcomes: **correct**, **pair swap** (heard the sound-alike), **off-pair**
 (heard another real drug or dose), **missed** (nothing recognisable).
