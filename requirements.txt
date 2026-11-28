@@ -1,0 +1,10 @@
+elevenlabs>=2.0
+rapidfuzz>=3.0
+numpy
+scipy
+soundfile
+pandas
+pyyaml
+pytest
+fastapi
+uvicorn

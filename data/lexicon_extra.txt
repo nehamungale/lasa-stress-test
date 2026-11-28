@@ -1,0 +1,4 @@
+# Real drug names missing from the US FDA NDC list, added by hand audit.
+# Each line: name  # why. Keep this short and justified: every entry was
+# added after reading a transcript, so list it in the write-up.
+chlorprothixene  # thioxanthene antipsychotic, marketed in Europe; found in scribe_v3 audit 2026-11-28

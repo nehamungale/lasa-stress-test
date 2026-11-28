@@ -1,0 +1,38 @@
+pair_id,drug_a,drug_b,kind,note,ismp_2024
+P01,hydroxyzine,hydralazine,generic,antihistamine vs antihypertensive,listed: hydrALAZINE / hydrOXYzine
+P02,Celebrex,Celexa,brand,NSAID vs SSRI,listed: CeleBREX / CeleXA
+P03,Celebrex,Cerebyx,brand,NSAID vs anticonvulsant,listed: CeleBREX / Cerebyx
+P04,clonidine,Klonopin,mixed,antihypertensive vs benzodiazepine,listed: clonazePAM / cloNIDine
+P05,clonazepam,lorazepam,generic,two benzodiazepines different potency,listed: clonazePAM / LORazepam
+P06,Lamictal,Lamisil,brand,anticonvulsant vs antifungal,listed: LaMICtal / LamISIL
+P07,Paxil,Plavix,brand,SSRI vs antiplatelet,listed: Paxil / Plavix
+P08,tramadol,trazodone,generic,opioid analgesic vs antidepressant,listed: traMADol / traZODone
+P09,Toradol,tramadol,mixed,NSAID vs opioid,NOT LISTED
+P10,metformin,metronidazole,generic,antidiabetic vs antibiotic,listed: metFORMIN / metroNIDAZOLE
+P11,hydrocodone,oxycodone,generic,two opioids different potency,listed: HYDROcodone / oxyCODONE
+P12,hydromorphone,morphine,generic,high-potency vs standard opioid,listed: HYDROmorphone / morphine
+P13,Adderall,Inderal,brand,stimulant vs beta blocker,listed: Adderall / Inderal
+P14,Keppra,Kaletra,brand,anticonvulsant vs antiretroviral,listed: Kaletra / Keppra
+P15,risperidone,ropinirole,generic,antipsychotic vs dopamine agonist,listed: RisperDAL / rOPINIRole
+P16,glipizide,glyburide,generic,two sulfonylureas,listed: glipiZIDE / glyBURIDE
+P17,NovoLog,Novolin,brand,rapid vs human insulin,listed: NovoLIN / NovoLOG
+P18,Humalog,Humulin,brand,rapid vs human insulin,listed: HumaLOG / HumuLIN
+P19,prednisone,prednisolone,generic,steroid prodrug vs active form,listed: prednisoLONE / predniSONE
+P20,Lunesta,Neulasta,brand,hypnotic vs growth factor,listed: Lunesta / Neulasta
+P21,Flomax,Fosamax,brand,alpha blocker vs bisphosphonate,NOT LISTED
+P22,Cozaar,Zocor,brand,ARB vs statin,listed: Cozaar / Zocor
+P23,tizanidine,tiagabine,generic,muscle relaxant vs anticonvulsant,listed: tiaGABine / tiZANidine
+P24,sitagliptin,sumatriptan,generic,antidiabetic vs antimigraine,listed: SITagliptin / SUMAtriptan
+P25,chlorpromazine,chlorpropamide,generic,antipsychotic vs sulfonylurea,listed: chlorproMAZINE / chlorproPAMIDE
+P26,Zyprexa,Zyrtec,brand,antipsychotic vs antihistamine,listed: ZyPREXA / ZyrTEC
+P27,Celexa,Zyprexa,brand,SSRI vs antipsychotic,listed: CeleXA / ZyPREXA
+P28,Seroquel,Sinequan,brand,antipsychotic vs tricyclic,listed: Seroquel / Sinequan
+P29,Amaryl,Reminyl,brand,sulfonylurea vs cholinesterase inhibitor,listed: Amaryl / Reminyl
+P30,Xanax,Zantac,brand,benzodiazepine vs H2 blocker,listed: Xanax / Zantac
+D01,15,50,dose,fifteen vs fifty,n/a (dose pair)
+D02,13,30,dose,thirteen vs thirty,n/a (dose pair)
+D03,14,40,dose,fourteen vs forty,n/a (dose pair)
+D04,16,60,dose,sixteen vs sixty,n/a (dose pair)
+D05,17,70,dose,seventeen vs seventy,n/a (dose pair)
+D06,18,80,dose,eighteen vs eighty,n/a (dose pair)
+D07,19,90,dose,nineteen vs ninety,n/a (dose pair)

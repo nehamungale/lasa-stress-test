@@ -1,0 +1,209 @@
+clip_id,pair_id,kind,target,confusable,text
+P01_a_0,P01,drug,hydroxyzine,hydralazine,"Hi, I'm calling to refill my hydroxyzine, please."
+P01_a_1,P01,drug,hydroxyzine,hydralazine,"Yeah, it's the hydroxyzine I need, I ran out on Tuesday."
+P01_a_2,P01,drug,hydroxyzine,hydralazine,My GP started me on hydroxyzine last month and I need a repeat prescription.
+P01_b_0,P01,drug,hydralazine,hydroxyzine,"Hi, I'm calling to refill my hydralazine, please."
+P01_b_1,P01,drug,hydralazine,hydroxyzine,"Yeah, it's the hydralazine I need, I ran out on Tuesday."
+P01_b_2,P01,drug,hydralazine,hydroxyzine,My GP started me on hydralazine last month and I need a repeat prescription.
+P02_a_0,P02,drug,Celebrex,Celexa,"Hi, I'm calling to refill my Celebrex, please."
+P02_a_1,P02,drug,Celebrex,Celexa,"Yeah, it's the Celebrex I need, I ran out on Tuesday."
+P02_a_2,P02,drug,Celebrex,Celexa,My GP started me on Celebrex last month and I need a repeat prescription.
+P02_b_0,P02,drug,Celexa,Celebrex,"Hi, I'm calling to refill my Celexa, please."
+P02_b_1,P02,drug,Celexa,Celebrex,"Yeah, it's the Celexa I need, I ran out on Tuesday."
+P02_b_2,P02,drug,Celexa,Celebrex,My GP started me on Celexa last month and I need a repeat prescription.
+P03_a_0,P03,drug,Celebrex,Cerebyx,"Hi, I'm calling to refill my Celebrex, please."
+P03_a_1,P03,drug,Celebrex,Cerebyx,"Yeah, it's the Celebrex I need, I ran out on Tuesday."
+P03_a_2,P03,drug,Celebrex,Cerebyx,My GP started me on Celebrex last month and I need a repeat prescription.
+P03_b_0,P03,drug,Cerebyx,Celebrex,"Hi, I'm calling to refill my Cerebyx, please."
+P03_b_1,P03,drug,Cerebyx,Celebrex,"Yeah, it's the Cerebyx I need, I ran out on Tuesday."
+P03_b_2,P03,drug,Cerebyx,Celebrex,My GP started me on Cerebyx last month and I need a repeat prescription.
+P04_a_0,P04,drug,clonidine,Klonopin,"Hi, I'm calling to refill my clonidine, please."
+P04_a_1,P04,drug,clonidine,Klonopin,"Yeah, it's the clonidine I need, I ran out on Tuesday."
+P04_a_2,P04,drug,clonidine,Klonopin,My GP started me on clonidine last month and I need a repeat prescription.
+P04_b_0,P04,drug,Klonopin,clonidine,"Hi, I'm calling to refill my Klonopin, please."
+P04_b_1,P04,drug,Klonopin,clonidine,"Yeah, it's the Klonopin I need, I ran out on Tuesday."
+P04_b_2,P04,drug,Klonopin,clonidine,My GP started me on Klonopin last month and I need a repeat prescription.
+P05_a_0,P05,drug,clonazepam,lorazepam,"Hi, I'm calling to refill my clonazepam, please."
+P05_a_1,P05,drug,clonazepam,lorazepam,"Yeah, it's the clonazepam I need, I ran out on Tuesday."
+P05_a_2,P05,drug,clonazepam,lorazepam,My GP started me on clonazepam last month and I need a repeat prescription.
+P05_b_0,P05,drug,lorazepam,clonazepam,"Hi, I'm calling to refill my lorazepam, please."
+P05_b_1,P05,drug,lorazepam,clonazepam,"Yeah, it's the lorazepam I need, I ran out on Tuesday."
+P05_b_2,P05,drug,lorazepam,clonazepam,My GP started me on lorazepam last month and I need a repeat prescription.
+P06_a_0,P06,drug,Lamictal,Lamisil,"Hi, I'm calling to refill my Lamictal, please."
+P06_a_1,P06,drug,Lamictal,Lamisil,"Yeah, it's the Lamictal I need, I ran out on Tuesday."
+P06_a_2,P06,drug,Lamictal,Lamisil,My GP started me on Lamictal last month and I need a repeat prescription.
+P06_b_0,P06,drug,Lamisil,Lamictal,"Hi, I'm calling to refill my Lamisil, please."
+P06_b_1,P06,drug,Lamisil,Lamictal,"Yeah, it's the Lamisil I need, I ran out on Tuesday."
+P06_b_2,P06,drug,Lamisil,Lamictal,My GP started me on Lamisil last month and I need a repeat prescription.
+P07_a_0,P07,drug,Paxil,Plavix,"Hi, I'm calling to refill my Paxil, please."
+P07_a_1,P07,drug,Paxil,Plavix,"Yeah, it's the Paxil I need, I ran out on Tuesday."
+P07_a_2,P07,drug,Paxil,Plavix,My GP started me on Paxil last month and I need a repeat prescription.
+P07_b_0,P07,drug,Plavix,Paxil,"Hi, I'm calling to refill my Plavix, please."
+P07_b_1,P07,drug,Plavix,Paxil,"Yeah, it's the Plavix I need, I ran out on Tuesday."
+P07_b_2,P07,drug,Plavix,Paxil,My GP started me on Plavix last month and I need a repeat prescription.
+P08_a_0,P08,drug,tramadol,trazodone,"Hi, I'm calling to refill my tramadol, please."
+P08_a_1,P08,drug,tramadol,trazodone,"Yeah, it's the tramadol I need, I ran out on Tuesday."
+P08_a_2,P08,drug,tramadol,trazodone,My GP started me on tramadol last month and I need a repeat prescription.
+P08_b_0,P08,drug,trazodone,tramadol,"Hi, I'm calling to refill my trazodone, please."
+P08_b_1,P08,drug,trazodone,tramadol,"Yeah, it's the trazodone I need, I ran out on Tuesday."
+P08_b_2,P08,drug,trazodone,tramadol,My GP started me on trazodone last month and I need a repeat prescription.
+P09_a_0,P09,drug,Toradol,tramadol,"Hi, I'm calling to refill my Toradol, please."
+P09_a_1,P09,drug,Toradol,tramadol,"Yeah, it's the Toradol I need, I ran out on Tuesday."
+P09_a_2,P09,drug,Toradol,tramadol,My GP started me on Toradol last month and I need a repeat prescription.
+P09_b_0,P09,drug,tramadol,Toradol,"Hi, I'm calling to refill my tramadol, please."
+P09_b_1,P09,drug,tramadol,Toradol,"Yeah, it's the tramadol I need, I ran out on Tuesday."
+P09_b_2,P09,drug,tramadol,Toradol,My GP started me on tramadol last month and I need a repeat prescription.
+P10_a_0,P10,drug,metformin,metronidazole,"Hi, I'm calling to refill my metformin, please."
+P10_a_1,P10,drug,metformin,metronidazole,"Yeah, it's the metformin I need, I ran out on Tuesday."
+P10_a_2,P10,drug,metformin,metronidazole,My GP started me on metformin last month and I need a repeat prescription.
+P10_b_0,P10,drug,metronidazole,metformin,"Hi, I'm calling to refill my metronidazole, please."
+P10_b_1,P10,drug,metronidazole,metformin,"Yeah, it's the metronidazole I need, I ran out on Tuesday."
+P10_b_2,P10,drug,metronidazole,metformin,My GP started me on metronidazole last month and I need a repeat prescription.
+P11_a_0,P11,drug,hydrocodone,oxycodone,"Hi, I'm calling to refill my hydrocodone, please."
+P11_a_1,P11,drug,hydrocodone,oxycodone,"Yeah, it's the hydrocodone I need, I ran out on Tuesday."
+P11_a_2,P11,drug,hydrocodone,oxycodone,My GP started me on hydrocodone last month and I need a repeat prescription.
+P11_b_0,P11,drug,oxycodone,hydrocodone,"Hi, I'm calling to refill my oxycodone, please."
+P11_b_1,P11,drug,oxycodone,hydrocodone,"Yeah, it's the oxycodone I need, I ran out on Tuesday."
+P11_b_2,P11,drug,oxycodone,hydrocodone,My GP started me on oxycodone last month and I need a repeat prescription.
+P12_a_0,P12,drug,hydromorphone,morphine,"Hi, I'm calling to refill my hydromorphone, please."
+P12_a_1,P12,drug,hydromorphone,morphine,"Yeah, it's the hydromorphone I need, I ran out on Tuesday."
+P12_a_2,P12,drug,hydromorphone,morphine,My GP started me on hydromorphone last month and I need a repeat prescription.
+P12_b_0,P12,drug,morphine,hydromorphone,"Hi, I'm calling to refill my morphine, please."
+P12_b_1,P12,drug,morphine,hydromorphone,"Yeah, it's the morphine I need, I ran out on Tuesday."
+P12_b_2,P12,drug,morphine,hydromorphone,My GP started me on morphine last month and I need a repeat prescription.
+P13_a_0,P13,drug,Adderall,Inderal,"Hi, I'm calling to refill my Adderall, please."
+P13_a_1,P13,drug,Adderall,Inderal,"Yeah, it's the Adderall I need, I ran out on Tuesday."
+P13_a_2,P13,drug,Adderall,Inderal,My GP started me on Adderall last month and I need a repeat prescription.
+P13_b_0,P13,drug,Inderal,Adderall,"Hi, I'm calling to refill my Inderal, please."
+P13_b_1,P13,drug,Inderal,Adderall,"Yeah, it's the Inderal I need, I ran out on Tuesday."
+P13_b_2,P13,drug,Inderal,Adderall,My GP started me on Inderal last month and I need a repeat prescription.
+P14_a_0,P14,drug,Keppra,Kaletra,"Hi, I'm calling to refill my Keppra, please."
+P14_a_1,P14,drug,Keppra,Kaletra,"Yeah, it's the Keppra I need, I ran out on Tuesday."
+P14_a_2,P14,drug,Keppra,Kaletra,My GP started me on Keppra last month and I need a repeat prescription.
+P14_b_0,P14,drug,Kaletra,Keppra,"Hi, I'm calling to refill my Kaletra, please."
+P14_b_1,P14,drug,Kaletra,Keppra,"Yeah, it's the Kaletra I need, I ran out on Tuesday."
+P14_b_2,P14,drug,Kaletra,Keppra,My GP started me on Kaletra last month and I need a repeat prescription.
+P15_a_0,P15,drug,risperidone,ropinirole,"Hi, I'm calling to refill my risperidone, please."
+P15_a_1,P15,drug,risperidone,ropinirole,"Yeah, it's the risperidone I need, I ran out on Tuesday."
+P15_a_2,P15,drug,risperidone,ropinirole,My GP started me on risperidone last month and I need a repeat prescription.
+P15_b_0,P15,drug,ropinirole,risperidone,"Hi, I'm calling to refill my ropinirole, please."
+P15_b_1,P15,drug,ropinirole,risperidone,"Yeah, it's the ropinirole I need, I ran out on Tuesday."
+P15_b_2,P15,drug,ropinirole,risperidone,My GP started me on ropinirole last month and I need a repeat prescription.
+P16_a_0,P16,drug,glipizide,glyburide,"Hi, I'm calling to refill my glipizide, please."
+P16_a_1,P16,drug,glipizide,glyburide,"Yeah, it's the glipizide I need, I ran out on Tuesday."
+P16_a_2,P16,drug,glipizide,glyburide,My GP started me on glipizide last month and I need a repeat prescription.
+P16_b_0,P16,drug,glyburide,glipizide,"Hi, I'm calling to refill my glyburide, please."
+P16_b_1,P16,drug,glyburide,glipizide,"Yeah, it's the glyburide I need, I ran out on Tuesday."
+P16_b_2,P16,drug,glyburide,glipizide,My GP started me on glyburide last month and I need a repeat prescription.
+P17_a_0,P17,drug,NovoLog,Novolin,"Hi, I'm calling to refill my NovoLog, please."
+P17_a_1,P17,drug,NovoLog,Novolin,"Yeah, it's the NovoLog I need, I ran out on Tuesday."
+P17_a_2,P17,drug,NovoLog,Novolin,My GP started me on NovoLog last month and I need a repeat prescription.
+P17_b_0,P17,drug,Novolin,NovoLog,"Hi, I'm calling to refill my Novolin, please."
+P17_b_1,P17,drug,Novolin,NovoLog,"Yeah, it's the Novolin I need, I ran out on Tuesday."
+P17_b_2,P17,drug,Novolin,NovoLog,My GP started me on Novolin last month and I need a repeat prescription.
+P18_a_0,P18,drug,Humalog,Humulin,"Hi, I'm calling to refill my Humalog, please."
+P18_a_1,P18,drug,Humalog,Humulin,"Yeah, it's the Humalog I need, I ran out on Tuesday."
+P18_a_2,P18,drug,Humalog,Humulin,My GP started me on Humalog last month and I need a repeat prescription.
+P18_b_0,P18,drug,Humulin,Humalog,"Hi, I'm calling to refill my Humulin, please."
+P18_b_1,P18,drug,Humulin,Humalog,"Yeah, it's the Humulin I need, I ran out on Tuesday."
+P18_b_2,P18,drug,Humulin,Humalog,My GP started me on Humulin last month and I need a repeat prescription.
+P19_a_0,P19,drug,prednisone,prednisolone,"Hi, I'm calling to refill my prednisone, please."
+P19_a_1,P19,drug,prednisone,prednisolone,"Yeah, it's the prednisone I need, I ran out on Tuesday."
+P19_a_2,P19,drug,prednisone,prednisolone,My GP started me on prednisone last month and I need a repeat prescription.
+P19_b_0,P19,drug,prednisolone,prednisone,"Hi, I'm calling to refill my prednisolone, please."
+P19_b_1,P19,drug,prednisolone,prednisone,"Yeah, it's the prednisolone I need, I ran out on Tuesday."
+P19_b_2,P19,drug,prednisolone,prednisone,My GP started me on prednisolone last month and I need a repeat prescription.
+P20_a_0,P20,drug,Lunesta,Neulasta,"Hi, I'm calling to refill my Lunesta, please."
+P20_a_1,P20,drug,Lunesta,Neulasta,"Yeah, it's the Lunesta I need, I ran out on Tuesday."
+P20_a_2,P20,drug,Lunesta,Neulasta,My GP started me on Lunesta last month and I need a repeat prescription.
+P20_b_0,P20,drug,Neulasta,Lunesta,"Hi, I'm calling to refill my Neulasta, please."
+P20_b_1,P20,drug,Neulasta,Lunesta,"Yeah, it's the Neulasta I need, I ran out on Tuesday."
+P20_b_2,P20,drug,Neulasta,Lunesta,My GP started me on Neulasta last month and I need a repeat prescription.
+P21_a_0,P21,drug,Flomax,Fosamax,"Hi, I'm calling to refill my Flomax, please."
+P21_a_1,P21,drug,Flomax,Fosamax,"Yeah, it's the Flomax I need, I ran out on Tuesday."
+P21_a_2,P21,drug,Flomax,Fosamax,My GP started me on Flomax last month and I need a repeat prescription.
+P21_b_0,P21,drug,Fosamax,Flomax,"Hi, I'm calling to refill my Fosamax, please."
+P21_b_1,P21,drug,Fosamax,Flomax,"Yeah, it's the Fosamax I need, I ran out on Tuesday."
+P21_b_2,P21,drug,Fosamax,Flomax,My GP started me on Fosamax last month and I need a repeat prescription.
+P22_a_0,P22,drug,Cozaar,Zocor,"Hi, I'm calling to refill my Cozaar, please."
+P22_a_1,P22,drug,Cozaar,Zocor,"Yeah, it's the Cozaar I need, I ran out on Tuesday."
+P22_a_2,P22,drug,Cozaar,Zocor,My GP started me on Cozaar last month and I need a repeat prescription.
+P22_b_0,P22,drug,Zocor,Cozaar,"Hi, I'm calling to refill my Zocor, please."
+P22_b_1,P22,drug,Zocor,Cozaar,"Yeah, it's the Zocor I need, I ran out on Tuesday."
+P22_b_2,P22,drug,Zocor,Cozaar,My GP started me on Zocor last month and I need a repeat prescription.
+P23_a_0,P23,drug,tizanidine,tiagabine,"Hi, I'm calling to refill my tizanidine, please."
+P23_a_1,P23,drug,tizanidine,tiagabine,"Yeah, it's the tizanidine I need, I ran out on Tuesday."
+P23_a_2,P23,drug,tizanidine,tiagabine,My GP started me on tizanidine last month and I need a repeat prescription.
+P23_b_0,P23,drug,tiagabine,tizanidine,"Hi, I'm calling to refill my tiagabine, please."
+P23_b_1,P23,drug,tiagabine,tizanidine,"Yeah, it's the tiagabine I need, I ran out on Tuesday."
+P23_b_2,P23,drug,tiagabine,tizanidine,My GP started me on tiagabine last month and I need a repeat prescription.
+P24_a_0,P24,drug,sitagliptin,sumatriptan,"Hi, I'm calling to refill my sitagliptin, please."
+P24_a_1,P24,drug,sitagliptin,sumatriptan,"Yeah, it's the sitagliptin I need, I ran out on Tuesday."
+P24_a_2,P24,drug,sitagliptin,sumatriptan,My GP started me on sitagliptin last month and I need a repeat prescription.
+P24_b_0,P24,drug,sumatriptan,sitagliptin,"Hi, I'm calling to refill my sumatriptan, please."
+P24_b_1,P24,drug,sumatriptan,sitagliptin,"Yeah, it's the sumatriptan I need, I ran out on Tuesday."
+P24_b_2,P24,drug,sumatriptan,sitagliptin,My GP started me on sumatriptan last month and I need a repeat prescription.
+P25_a_0,P25,drug,chlorpromazine,chlorpropamide,"Hi, I'm calling to refill my chlorpromazine, please."
+P25_a_1,P25,drug,chlorpromazine,chlorpropamide,"Yeah, it's the chlorpromazine I need, I ran out on Tuesday."
+P25_a_2,P25,drug,chlorpromazine,chlorpropamide,My GP started me on chlorpromazine last month and I need a repeat prescription.
+P25_b_0,P25,drug,chlorpropamide,chlorpromazine,"Hi, I'm calling to refill my chlorpropamide, please."
+P25_b_1,P25,drug,chlorpropamide,chlorpromazine,"Yeah, it's the chlorpropamide I need, I ran out on Tuesday."
+P25_b_2,P25,drug,chlorpropamide,chlorpromazine,My GP started me on chlorpropamide last month and I need a repeat prescription.
+P26_a_0,P26,drug,Zyprexa,Zyrtec,"Hi, I'm calling to refill my Zyprexa, please."
+P26_a_1,P26,drug,Zyprexa,Zyrtec,"Yeah, it's the Zyprexa I need, I ran out on Tuesday."
+P26_a_2,P26,drug,Zyprexa,Zyrtec,My GP started me on Zyprexa last month and I need a repeat prescription.
+P26_b_0,P26,drug,Zyrtec,Zyprexa,"Hi, I'm calling to refill my Zyrtec, please."
+P26_b_1,P26,drug,Zyrtec,Zyprexa,"Yeah, it's the Zyrtec I need, I ran out on Tuesday."
+P26_b_2,P26,drug,Zyrtec,Zyprexa,My GP started me on Zyrtec last month and I need a repeat prescription.
+P27_a_0,P27,drug,Celexa,Zyprexa,"Hi, I'm calling to refill my Celexa, please."
+P27_a_1,P27,drug,Celexa,Zyprexa,"Yeah, it's the Celexa I need, I ran out on Tuesday."
+P27_a_2,P27,drug,Celexa,Zyprexa,My GP started me on Celexa last month and I need a repeat prescription.
+P27_b_0,P27,drug,Zyprexa,Celexa,"Hi, I'm calling to refill my Zyprexa, please."
+P27_b_1,P27,drug,Zyprexa,Celexa,"Yeah, it's the Zyprexa I need, I ran out on Tuesday."
+P27_b_2,P27,drug,Zyprexa,Celexa,My GP started me on Zyprexa last month and I need a repeat prescription.
+P28_a_0,P28,drug,Seroquel,Sinequan,"Hi, I'm calling to refill my Seroquel, please."
+P28_a_1,P28,drug,Seroquel,Sinequan,"Yeah, it's the Seroquel I need, I ran out on Tuesday."
+P28_a_2,P28,drug,Seroquel,Sinequan,My GP started me on Seroquel last month and I need a repeat prescription.
+P28_b_0,P28,drug,Sinequan,Seroquel,"Hi, I'm calling to refill my Sinequan, please."
+P28_b_1,P28,drug,Sinequan,Seroquel,"Yeah, it's the Sinequan I need, I ran out on Tuesday."
+P28_b_2,P28,drug,Sinequan,Seroquel,My GP started me on Sinequan last month and I need a repeat prescription.
+P29_a_0,P29,drug,Amaryl,Reminyl,"Hi, I'm calling to refill my Amaryl, please."
+P29_a_1,P29,drug,Amaryl,Reminyl,"Yeah, it's the Amaryl I need, I ran out on Tuesday."
+P29_a_2,P29,drug,Amaryl,Reminyl,My GP started me on Amaryl last month and I need a repeat prescription.
+P29_b_0,P29,drug,Reminyl,Amaryl,"Hi, I'm calling to refill my Reminyl, please."
+P29_b_1,P29,drug,Reminyl,Amaryl,"Yeah, it's the Reminyl I need, I ran out on Tuesday."
+P29_b_2,P29,drug,Reminyl,Amaryl,My GP started me on Reminyl last month and I need a repeat prescription.
+P30_a_0,P30,drug,Xanax,Zantac,"Hi, I'm calling to refill my Xanax, please."
+P30_a_1,P30,drug,Xanax,Zantac,"Yeah, it's the Xanax I need, I ran out on Tuesday."
+P30_a_2,P30,drug,Xanax,Zantac,My GP started me on Xanax last month and I need a repeat prescription.
+P30_b_0,P30,drug,Zantac,Xanax,"Hi, I'm calling to refill my Zantac, please."
+P30_b_1,P30,drug,Zantac,Xanax,"Yeah, it's the Zantac I need, I ran out on Tuesday."
+P30_b_2,P30,drug,Zantac,Xanax,My GP started me on Zantac last month and I need a repeat prescription.
+D01_a_0,D01,dose,15,50,"I take 15 units of my long-acting insulin at night, can you refill it?"
+D01_a_1,D01,dose,15,50,"The doctor said 15 milligrams, twice a day."
+D01_b_0,D01,dose,50,15,"I take 50 units of my long-acting insulin at night, can you refill it?"
+D01_b_1,D01,dose,50,15,"The doctor said 50 milligrams, twice a day."
+D02_a_0,D02,dose,13,30,"I take 13 units of my long-acting insulin at night, can you refill it?"
+D02_a_1,D02,dose,13,30,"The doctor said 13 milligrams, twice a day."
+D02_b_0,D02,dose,30,13,"I take 30 units of my long-acting insulin at night, can you refill it?"
+D02_b_1,D02,dose,30,13,"The doctor said 30 milligrams, twice a day."
+D03_a_0,D03,dose,14,40,"I take 14 units of my long-acting insulin at night, can you refill it?"
+D03_a_1,D03,dose,14,40,"The doctor said 14 milligrams, twice a day."
+D03_b_0,D03,dose,40,14,"I take 40 units of my long-acting insulin at night, can you refill it?"
+D03_b_1,D03,dose,40,14,"The doctor said 40 milligrams, twice a day."
+D04_a_0,D04,dose,16,60,"I take 16 units of my long-acting insulin at night, can you refill it?"
+D04_a_1,D04,dose,16,60,"The doctor said 16 milligrams, twice a day."
+D04_b_0,D04,dose,60,16,"I take 60 units of my long-acting insulin at night, can you refill it?"
+D04_b_1,D04,dose,60,16,"The doctor said 60 milligrams, twice a day."
+D05_a_0,D05,dose,17,70,"I take 17 units of my long-acting insulin at night, can you refill it?"
+D05_a_1,D05,dose,17,70,"The doctor said 17 milligrams, twice a day."
+D05_b_0,D05,dose,70,17,"I take 70 units of my long-acting insulin at night, can you refill it?"
+D05_b_1,D05,dose,70,17,"The doctor said 70 milligrams, twice a day."
+D06_a_0,D06,dose,18,80,"I take 18 units of my long-acting insulin at night, can you refill it?"
+D06_a_1,D06,dose,18,80,"The doctor said 18 milligrams, twice a day."
+D06_b_0,D06,dose,80,18,"I take 80 units of my long-acting insulin at night, can you refill it?"
+D06_b_1,D06,dose,80,18,"The doctor said 80 milligrams, twice a day."
+D07_a_0,D07,dose,19,90,"I take 19 units of my long-acting insulin at night, can you refill it?"
+D07_a_1,D07,dose,19,90,"The doctor said 19 milligrams, twice a day."
+D07_b_0,D07,dose,90,19,"I take 90 units of my long-acting insulin at night, can you refill it?"
+D07_b_1,D07,dose,90,19,"The doctor said 90 milligrams, twice a day."
