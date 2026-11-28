@@ -6,9 +6,9 @@ Neha Mungale · 28 November 2026 · code and raw outputs in this repo
 
 A voice agent taking a prescription refill acts on the transcript. Word error
 rate counts *hydroxyzine → hydralazine* as one wrong word in nine (WER 0.11). A
-pharmacist counts it as an antihistamine swapped for a blood-pressure drug.
+pharmacist counts it as an antihistamine swapped for a blood pressure drug.
 **How often does Scribe turn a drug or dose into a different one under
-phone-call conditions, and does giving it the formulary help?**
+phone call conditions, and does giving it the formulary help?**
 
 ## Method
 
@@ -23,13 +23,13 @@ phone-call conditions, and does giving it the formulary help?**
 - **Transcription.** Batch Scribe: `scribe_v3`; `scribe_v3` with the 56 drug
   names passed as `keyterms`; `scribe_v2_medical`.
 - **Scoring.** Each transcript is mapped to a drug with RapidFuzz plus a
-  brand↔generic table (Klonopin = clonazepam) and a 23,696-name lexicon built
+  brand↔generic table (Klonopin = clonazepam) and a 23,696 name lexicon built
   from the FDA NDC directory. Outcomes: **correct**; **pair swap** (heard the
   sound-alike); **off-pair** (heard some other real drug or dose); **missed**
-  (nothing recognisable, so the agent has to ask again: annoying, not harmful).
+  (nothing recognisable, so the agent has to ask again: annoying but not harmful).
   Headline metric: **wrong-drug rate** = pair swap + off-pair.
 - **Checks.** Every non-correct row read by hand, plus a random 30 "correct"
-  rows. I listened to the clean audio behind four suspicious errors; the one
+  rows. I listened to the clean audio behind 4 suspicious errors; the one
   where the TTS mispronounced the drug is excluded and listed in the report.
 
 ## Results (666 clips per setup)
@@ -45,7 +45,7 @@ phone-call conditions, and does giving it the formulary help?**
 - **The medical model alone did not clearly beat the general one.** 3 vs 7
   wrong is too few to separate them, and it had the *highest* WER of the three:
   WER and medication safety ranked the setups differently.
-- **Real errors had low WER.** Every wrong-drug transcript had WER 0.11.
+- **Real errors had low WER.** Every wrong drug transcript had WER 0.11.
   *prednisolone → prednisone* happened on clean 30 dB audio that a human had
   confirmed was pronounced correctly. *chlorpropamide* (a diabetes drug) was
   heard as *chlorpromazine* (an antipsychotic) by both models, in two voices.
@@ -72,22 +72,22 @@ well as the drug.
 
 ## What this does not show
 
-- **Synthetic speech is a stand-in.** Three premade voices, no Indian, Scottish
-  or older-female accent (the Free tier can't use Voice Library voices over the
+- **Synthetic speech is a stand in.** Three premade voices, no Indian, Scottish
+  or older female accent (the Free tier can't use Voice Library voices over the
   API), and the fast `flash` model. Real callers hesitate, mispronounce and
-  code-switch, so treat these rates as a **lower bound**. No patient data was
+  code switch, so treat these rates as a **lower bound**. No patient data was
   used anywhere.
 - **Small numbers.** The 7 `scribe_v3` errors come from 5 spoken clips; each
   clip appears at three noise levels, so these aren't independent trials. The
   keyterm effect is a strong signal, not a measured effect size.
 - **US-centric list.** 28 of the 30 drug pairs are on ISMP's List of Confused
   Drug Names (updated through June 2024). Toradol/tramadol and Flomax/Fosamax
-  are not. Neither produced a wrong-drug error, so the headline numbers don't
-  depend on them. The lexicon is US NDC plus one hand-added name
+  are not. Neither produced a wrong drug error, so the headline numbers don't
+  depend on them. The lexicon is US NDC plus one hand added name
   (chlorprothixene, found during the audit). A UK version should use NHS dm+d
   and UK brands.
 - **Scorer limits.** 85% fuzzy threshold: the medical model's "Selexa" (83%)
-  counts as missed, not correct. The number detector doesn't count one–twelve
+  counts as missed, not correct. The number detector doesn't count one twelve
   (it missed "two" above).
 - **Not yet run:** medical model + keyterms, Scribe v3 Live (realtime), and
   Scribe v3 Live Medical, which is only available inside ElevenAgents.
